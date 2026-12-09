@@ -1,0 +1,11 @@
+{
+  "id": "vexing_spell",
+  "display_name": "Vexing (Goety)",
+  "goety_focus": "goety:vexing_focus",
+  "irons_school": "irons_spellbooks:evocation",
+  "mana_cost": 60,
+  "cooldown_seconds": 30.0,
+  "soul_cost": 0,
+  "cast_time": -1,
+  "staff_item": "auto"
+}

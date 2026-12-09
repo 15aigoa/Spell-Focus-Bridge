@@ -1,0 +1,48 @@
+// 注意: このbuild.gradleは未検証です(このセッションではForgeのMavenに接続できず、ビルド確認ができていません)。
+// ForgeGradle 6 の標準的なMDK構成に合わせて書いています。
+plugins {
+    id 'java'
+    id 'net.minecraftforge.gradle' version '[6.0,6.2)'
+}
+
+version = mod_version
+group = 'dev.igoa.spellfocusbridge'
+base { archivesName = mod_id }
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+
+repositories {
+    // libs/ に置いたjarを使う
+    flatDir { dir 'libs' }
+    maven { url = 'https://maven.minecraftforge.net/' }
+}
+
+minecraft {
+    mappings channel: 'official', version: minecraft_version
+    runs {
+        client {
+            workingDirectory project.file('run')
+            property 'forge.logging.console.level', 'debug'
+            mods { "${mod_id}" { source sourceSets.main } }
+        }
+    }
+}
+
+dependencies {
+    minecraft "net.minecraftforge:forge:${minecraft_version}-${forge_version}"
+
+    // libs/ に次の名前でjarを置く(添付されたjarのファイル名を変更してコピー):
+    //   goety-2.5.61.1.jar
+    //   irons_spellbooks-1.20.1-3.16.4.jar
+    implementation fg.deobf("local:goety:2.5.61.1")
+    implementation fg.deobf("local:irons_spellbooks:1.20.1-3.16.4")
+    // Iron's/Goetyのクラスが参照するライブラリ(curios, geckolib, playeranimator, irons_lib)も
+    // コンパイル・実行に必要になる場合があります。足りないと言われたらlibs/に追加してください。
+}
+
+jar {
+    manifest { attributes 'Implementation-Title': mod_name, 'Implementation-Version': mod_version }
+}
+
+// 配布用jarをSRG名に変換する(ForgeGradle 6のMDKと同じ)
+jar.finalizedBy('reobfJar')
