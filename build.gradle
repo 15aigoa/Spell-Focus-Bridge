@@ -1,5 +1,5 @@
-// 注意: このbuild.gradleは未検証です(このセッションではForgeのMavenに接続できず、ビルド確認ができていません)。
-// ForgeGradle 6 の標準的なMDK構成に合わせて書いています。
+// ForgeGradle 6 setup for Forge 1.20.1 (see DEVELOPMENT.md for build instructions).
+// The dependency jars (Goety, Iron's Spellbooks) are not included: place them in libs/ (see libs/README.md).
 plugins {
     id 'java'
     id 'net.minecraftforge.gradle' version '[6.0,6.2)'
