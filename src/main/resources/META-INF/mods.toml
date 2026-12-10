@@ -3,13 +3,20 @@
 modLoader="javafml"
 loaderVersion="[47,)"
 license="MPL-2.0"
+issueTrackerURL="https://github.com/15aigoa/Spell-Focus-Bridge/issues"
 
 [[mods]]
 modId="spellfocusbridge"
 version="${file.jarVersion}"
 displayName="Spell Focus Bridge"
+displayURL="https://github.com/15aigoa/Spell-Focus-Bridge"
+authors="Igoa"
 description='''
-Iron's SpellbooksのspellをGoetyのFocusとして使えるようにする開発者向けブリッジ。
+A developer-oriented bridge that converts Iron's Spellbooks spells into Goety Focuses, and Goety Focuses into Iron's spells.
+This mod was created with the assistance of Claude (Anthropic).
+
+Iron's SpellbooksのspellとGoetyのFocusを相互に変換する開発者向けのブリッジです。
+このModはAnthropic社のAIモデル「Claude」の支援を受けて作成されました。
 '''
 
 [[dependencies.spellfocusbridge]]
