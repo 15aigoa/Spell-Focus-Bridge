@@ -31,9 +31,12 @@ src/main/java/dev/igoa/spellfocusbridge/
   IconPackGenerator.java     Writes source icons into a generated resource pack
   SourceRules.java           Handles the "remove source" options
   ConverterToolItem.java     Converter tool (right-click opens the GUI)
+  Config.java                Mod config (`debug_logging`)
+  DebugLog.java              Debug log helper
+  Validatable.java           Common interface of the JSON definitions
   client/                    GUI (ConverterScreen), source lists (SourceLists), command
 config_example/              Example JSON files
-verify/                      Verification JSON files and procedures
+  verification/              Verification JSON files and procedures (see config_example/verification/README.md)
 ```
 
 ## 3. Configuration paths
@@ -118,8 +121,8 @@ Item and spell registrations are never removed, so existing worlds stay intact.
 - Output goes to the client's `config/spellfocusbridge/`. On dedicated servers, copy the JSON to the same location on the server (no sync mechanism yet). **The files must be identical on the server and on every client**: items and spells are registered from them, so a mismatch makes the registries differ and prevents joining.
 
 ## 8. Verification
-- `verify/focus_to_spell/` and `verify/spell_to_focus/` contain verification JSON files. Debug logging needs both switches: `"debug": true` in the conversion JSON, **and** `debug_logging = true` in `config/spellfocusbridge/spellfocusbridge-common.toml` (default `false`, so nothing is logged unless you enable it). Logs appear in `logs/latest.log` tagged `[<id>]`.
-- Procedures and expected results are in `verify/README.md`. Expectations are derived from reading the code, not from runtime observation; keep them separate from confirmed results.
+- `config_example/verification/` contains verification JSON files (`focus_to_spell/`, `spell_to_focus/`, and `negative/` for startup-validation tests). Debug logging needs both switches: `"debug": true` in the conversion JSON, **and** `debug_logging = true` in `config/spellfocusbridge/spellfocusbridge-common.toml` (default `false`, so nothing is logged unless you enable it). Logs appear in `logs/latest.log` tagged `[<id>]`.
+- Procedures and expected results are in `config_example/verification/README.md`. Expectations are derived from reading the code, not from runtime observation; keep them separate from confirmed results.
 
 ## 9. Known limitations
 - Goety continuous/charging spells that do not fit Iron's casting flow may behave differently.
