@@ -1,0 +1,22 @@
+# Gradle / ForgeGradle
+.gradle/
+build/
+run/
+out/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+eclipse/
+
+# Third-party dependency jars (must not be committed or redistributed)
+libs/*.jar
+
+# Logs
+*.log
+logs/
+crash-reports/
