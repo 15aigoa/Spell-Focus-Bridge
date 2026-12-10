@@ -32,7 +32,7 @@ Spell Focus Bridge is a Forge 1.20.1 mod that converts spells from Iron's Spellb
 - **Source Focuses obtained from loot chests, villager trades, or drops cannot be blocked.**
 - **Iron's mana display may not update immediately** after a conversion uses mana.
 - **Continuous spells**: Goety Focus → Iron's spell consumes Iron's mana every 0.5 seconds (Iron's rule). Iron's spell → Goety Focus uses Iron's own casting: it runs for Iron's duration, mana (optional) and soul are paid once at the start, and using the Focus again stops it.
-- **Some features are still under testing.** Please report problems on the issue tracker.
+- **Some features are still under testing.** Please report problems on the [issue tracker](https://github.com/15aigoa/Spell-Focus-Bridge/issues).
 - **On a dedicated server, the JSON files must be identical on the server and on every client.** Items and spells are registered from them, so a mismatch prevents joining.
 - Invalid or duplicated JSON entries are skipped with an error in the log; they do not crash the game.
 - Other versions of Iron's Spellbooks or Goety may behave differently.
@@ -72,7 +72,7 @@ Spell Focus Bridge は、Iron's Spellbooks の spell を Goety の Focus に、G
 - **宝箱・取引・ドロップで手に入る元の Focus は止められません。**
 - **Iron's 側の mana 表示は、すぐには更新されない場合があります。**
 - **連続型**: Goety Focus → Iron's spell では、Iron's の仕様で 0.5 秒ごとに Iron's の mana を消費します。Iron's spell → Goety Focus は Iron's 本来の詠唱を使い、Iron's 側の時間まで続きます。mana（任意）と soul は開始時に 1 回だけ払い、もう一度使うと止まります。
-- **まだ検証中の機能があります。** 不具合があれば Issue で教えてください。
+- **まだ検証中の機能があります。** 不具合があれば [Issue](https://github.com/15aigoa/Spell-Focus-Bridge/issues) で教えてください。
 - **専用サーバーでは、サーバーとすべてのクライアントで JSON を同一にしてください。** アイテムと spell は JSON から登録されるため、内容が違うと接続できません。
 - 不正な JSON や重複した ID は、ログにエラーを出してスキップされます（クラッシュはしません）。
 - Iron's Spellbooks や Goety の別バージョンでは、動作が変わる可能性があります。
