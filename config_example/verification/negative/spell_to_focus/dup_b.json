@@ -1,0 +1,8 @@
+{
+  "id": "dup_test",
+  "display_name": "[検証] 重複ID (b)",
+  "irons_spell": "irons_spellbooks:fireball",
+  "spell_level": 1,
+  "goety_school": "nether",
+  "soul_cost": 0
+}

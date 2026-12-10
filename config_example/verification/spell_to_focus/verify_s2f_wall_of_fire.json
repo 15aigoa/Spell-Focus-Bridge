@@ -1,0 +1,12 @@
+{
+  "id": "verify_s2f_wall_of_fire",
+  "display_name": "[検証] Wall of Fire (リキャスト)",
+  "irons_spell": "irons_spellbooks:wall_of_fire",
+  "spell_level": 1,
+  "goety_school": "nether",
+  "soul_cost": 0,
+  "mana_cost": 0,
+  "cast_duration": 0,
+  "cooldown": 20,
+  "debug": true
+}

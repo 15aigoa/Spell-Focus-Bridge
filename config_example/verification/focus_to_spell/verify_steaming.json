@@ -1,0 +1,13 @@
+{
+  "id": "verify_steaming",
+  "display_name": "[検証] Steaming 非ever型",
+  "goety_focus": "goety:steaming_focus",
+  "irons_school": "irons_spellbooks:fire",
+  "mana_cost": 5,
+  "soul_cost": -1,
+  "cooldown_seconds": 1.0,
+  "staff_item": "auto",
+  "max_duration": 100,
+  "pulse_interval": -1,
+  "debug": true
+}

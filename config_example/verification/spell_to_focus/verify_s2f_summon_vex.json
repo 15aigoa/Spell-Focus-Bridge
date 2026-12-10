@@ -1,0 +1,12 @@
+{
+  "id": "verify_s2f_summon_vex",
+  "display_name": "[検証] Summon Vex (リキャスト)",
+  "irons_spell": "irons_spellbooks:summon_vex",
+  "spell_level": 1,
+  "goety_school": "ill",
+  "soul_cost": 0,
+  "mana_cost": 0,
+  "cast_duration": 0,
+  "cooldown": 20,
+  "debug": true
+}

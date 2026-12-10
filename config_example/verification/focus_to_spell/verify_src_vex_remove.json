@@ -1,0 +1,13 @@
+{
+  "id": "verify_src_vex_remove",
+  "display_name": "[検証] Vex 元Focusのレシピ削除+非表示",
+  "goety_focus": "goety:vexing_focus",
+  "irons_school": "irons_spellbooks:evocation",
+  "mana_cost": 5,
+  "soul_cost": 0,
+  "cooldown_seconds": 1.0,
+  "staff_item": "auto",
+  "remove_source_recipes": true,
+  "hide_source_item": true,
+  "debug": true
+}

@@ -1,0 +1,7 @@
+{
+  "id": "bad_school",
+  "display_name": "[検証] 不正な学派ID",
+  "goety_focus": "goety:ignite_focus",
+  "irons_school": "Irons Spellbooks:Fire",
+  "mana_cost": 5
+}

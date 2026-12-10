@@ -1,0 +1,8 @@
+{
+  "id": "bad_id_format",
+  "display_name": "[検証] 不正なID形式",
+  "irons_spell": "Irons_Spellbooks:Fireball",
+  "spell_level": 1,
+  "goety_school": "nether",
+  "soul_cost": 0
+}

@@ -1,0 +1,13 @@
+{
+  "id": "verify_vex_dark_wand",
+  "display_name": "[検証] Vex 杖=dark_wand固定",
+  "goety_focus": "goety:vexing_focus",
+  "irons_school": "irons_spellbooks:evocation",
+  "mana_cost": 5,
+  "soul_cost": 0,
+  "cooldown_seconds": 1.0,
+  "staff_item": "goety:dark_wand",
+  "max_duration": 100,
+  "pulse_interval": -1,
+  "debug": true
+}

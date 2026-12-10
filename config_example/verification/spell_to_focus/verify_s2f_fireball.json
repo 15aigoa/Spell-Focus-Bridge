@@ -1,0 +1,12 @@
+{
+  "id": "verify_s2f_fireball",
+  "display_name": "[検証] Fireball (基準)",
+  "irons_spell": "irons_spellbooks:fireball",
+  "spell_level": 3,
+  "goety_school": "nether",
+  "soul_cost": 0,
+  "mana_cost": 0,
+  "cast_duration": 0,
+  "cooldown": 20,
+  "debug": true
+}

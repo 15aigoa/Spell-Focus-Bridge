@@ -1,0 +1,12 @@
+{
+  "id": "verify_s2f_chain_lightning",
+  "display_name": "[検証] Chain Lightning (ターゲット)",
+  "irons_spell": "irons_spellbooks:chain_lightning",
+  "spell_level": 1,
+  "goety_school": "storm",
+  "soul_cost": 0,
+  "mana_cost": 0,
+  "cast_duration": 0,
+  "cooldown": 20,
+  "debug": true
+}

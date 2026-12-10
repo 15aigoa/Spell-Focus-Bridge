@@ -1,0 +1,7 @@
+{
+  "id": "dup_test_spell",
+  "display_name": "[検証] 重複ID (b)",
+  "goety_focus": "goety:ignite_focus",
+  "irons_school": "irons_spellbooks:fire",
+  "mana_cost": 5
+}

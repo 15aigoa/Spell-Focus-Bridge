@@ -1,0 +1,12 @@
+{
+  "id": "verify_s2f_fire_breath_soul",
+  "display_name": "[検証] Fire Breath soul10",
+  "irons_spell": "irons_spellbooks:fire_breath",
+  "spell_level": 1,
+  "goety_school": "nether",
+  "soul_cost": 10,
+  "mana_cost": 0,
+  "cast_duration": 0,
+  "cooldown": 20,
+  "debug": true
+}

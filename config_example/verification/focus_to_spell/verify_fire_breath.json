@@ -1,0 +1,13 @@
+{
+  "id": "verify_fire_breath",
+  "display_name": "[検証] Fire Breath 発射数上限",
+  "goety_focus": "goety:fire_breath_focus",
+  "irons_school": "irons_spellbooks:fire",
+  "mana_cost": 5,
+  "soul_cost": 0,
+  "cooldown_seconds": 1.0,
+  "staff_item": "auto",
+  "max_duration": 200,
+  "pulse_interval": -1,
+  "debug": true
+}
